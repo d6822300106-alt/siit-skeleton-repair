@@ -1,0 +1,46 @@
+work_dir: results/temporal_three_seed_original_settings/original/seed1
+seed: 1
+feeder: feeders.feeder_siit.Feeder
+train_feeder_args:
+  data_path: data/SIIT-CN-B/siit393_40_coors_labels.npz
+  split_path: data/SIIT-CN-B/fold_indices/fold_9_indices.npz
+  split: train
+  coordinate_key: X_hip
+  stream: joint
+val_feeder_args:
+  data_path: data/SIIT-CN-B/siit393_40_coors_labels.npz
+  split_path: data/SIIT-CN-B/fold_indices/fold_9_indices.npz
+  split: val_eval_main
+  coordinate_key: X_hip
+  stream: joint
+test_feeder_args:
+  data_path: data/SIIT-CN-B/siit393_40_coors_labels.npz
+  split_path: data/SIIT-CN-B/fold_indices/fold_9_indices.npz
+  split: test_eval_main
+  coordinate_key: X_hip
+  stream: joint
+model: model.hypergcn_temporal_screen.Model
+model_args:
+  num_class: 314
+  num_point: 20
+  num_person: 1
+  hyper_joints: 3
+  graph: graph.siit_cn_b.Graph
+  graph_args:
+    labeling_mode: virtual_ensemble
+  temporal_backend: original
+optimizer: SGD
+weight_decay: 0.0004
+base_lr: 0.05
+lr_decay_rate: 0.1
+warmup_steps: 6025
+lr_decay_steps:
+- 132550
+- 144600
+total_steps: 168700
+nesterov: true
+batch_size: 16
+test_batch_size: 64
+num_worker: 4
+num_epoch: 50
+checkpoint_selection: val_eval_main_macro_rank1
