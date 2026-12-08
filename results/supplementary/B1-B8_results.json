@@ -1,0 +1,566 @@
+{
+ "B8_timing_seconds": {
+  "windows": 53990,
+  "load_from_npz": 0.6874475479125977,
+  "cues": 2.7998619079589844,
+  "median_mad": 1.5711781978607178,
+  "mask_and_gate": 0.4240856170654297,
+  "interpolate_selected": 0.5401468276977539,
+  "selected_windows": 2543,
+  "cpu": "Linux VM on the Mac, 4 vCPU, numpy 2.2.6"
+ },
+ "B4": {
+  "repaired_points_total": 137613,
+  "flagged_points_total": 882754,
+  "repaired_share_by_joint": {
+   "HipCenter": 0.0,
+   "Spine": 6.21452915058897,
+   "ShoulderCenter": 6.450698698524122,
+   "Head": 4.246691809640078,
+   "ShoulderLeft": 6.422358352771904,
+   "ElbowLeft": 4.768444841693736,
+   "WristLeft": 4.919593352372233,
+   "HandLeft": 4.875992820445743,
+   "ShoulderRight": 6.504472687900126,
+   "ElbowRight": 4.998074309839914,
+   "WristRight": 4.957380480041857,
+   "HandRight": 4.879626198106283,
+   "HipLeft": 7.475311198796625,
+   "KneeLeft": 4.426907341602901,
+   "AnkleLeft": 5.319264895031719,
+   "FootLeft": 2.831127873093385,
+   "HipRight": 7.473131172200301,
+   "KneeRight": 4.597676091648318,
+   "AnkleRight": 5.6266486451134705,
+   "FootRight": 3.0120700805883165
+  },
+  "flagged_rate_by_joint_pct": {
+   "HipCenter": 0.0,
+   "Spine": 1.472911650305612,
+   "ShoulderCenter": 1.4554547138358955,
+   "Head": 0.7858862752361548,
+   "ShoulderLeft": 2.0870531579922207,
+   "ElbowLeft": 2.0551491016854975,
+   "WristLeft": 2.4372105945545472,
+   "HandLeft": 2.569688831265049,
+   "ShoulderRight": 2.2335617706982775,
+   "ElbowRight": 2.119235043526579,
+   "WristRight": 2.5900629746249306,
+   "HandRight": 2.807742174476755,
+   "HipLeft": 2.4291535469531396,
+   "KneeLeft": 2.4498518244119283,
+   "AnkleLeft": 2.9938877569920357,
+   "FootLeft": 1.3436747545841823,
+   "HipRight": 2.429616595665864,
+   "KneeRight": 2.4544360066679016,
+   "AnkleRight": 2.890581589183182,
+   "FootRight": 1.2706519725875163
+  },
+  "repaired_share_by_region": {
+   "trunk/head": 16.91191965875317,
+   "arms": 42.32594304317179,
+   "legs": 40.76213729807504
+  },
+  "flagged_share_by_region": {
+   "trunk/head": 9.086676469322144,
+   "arms": 46.236890458723494,
+   "legs": 44.676433071954364
+  },
+  "repaired_points_per_selected_window": {
+   "mean": 54.11443177349587,
+   "median": 48.0,
+   "p90": 72.0,
+   "max": 272
+  },
+  "subjects": {
+   "n": 314,
+   "subjects_with_any_repair": 303,
+   "repaired_window_pct_per_subject": {
+    "median": 3.7348305202957177,
+    "p10": 0.9123207714757011,
+    "p90": 10.375213967819239,
+    "max": 40.24390243902439
+   },
+   "share_of_repaired_windows_from_top10pct_subjects": 30.04325599685411
+  }
+ },
+ "B5": {
+  "runs": 90527,
+  "run_length_mean": 1.520132115280524,
+  "run_length_median": 1.0,
+  "run_length_p90": 3.0,
+  "run_length_max": 14,
+  "run_length_hist": {
+   "1": 58616,
+   "2": 22219,
+   "3": 6340,
+   "4": 2133,
+   "5": 705
+  },
+  "runs_ge6": 514,
+  "runs_ge10": 21,
+  "boundary_runs_at_start": 0,
+  "boundary_runs_at_end": 1518,
+  "boundary_points_at_end": 0,
+  "joints_with_flags": 38576,
+  "joints_left_unchanged_fewer_than_2_unflagged": 0,
+  "flag_frame_histogram_all_windows": {
+   "0": 0,
+   "1": 11533,
+   "2": 25979,
+   "3": 25721,
+   "4": 25485,
+   "5": 25092,
+   "6": 24390,
+   "7": 23961,
+   "8": 24288,
+   "9": 23610,
+   "10": 23476,
+   "11": 23275,
+   "12": 22964,
+   "13": 22581,
+   "14": 22571,
+   "15": 22256,
+   "16": 22267,
+   "17": 21957,
+   "18": 21658,
+   "19": 21997,
+   "20": 22105,
+   "21": 22204,
+   "22": 22032,
+   "23": 22010,
+   "24": 22119,
+   "25": 22321,
+   "26": 22299,
+   "27": 22183,
+   "28": 22523,
+   "29": 23269,
+   "30": 23203,
+   "31": 23399,
+   "32": 23297,
+   "33": 23349,
+   "34": 23658,
+   "35": 23421,
+   "36": 23803,
+   "37": 23934,
+   "38": 24708,
+   "39": 11856
+  },
+  "points_by_constant_extrapolation": 2393,
+  "repaired_points": 137613
+ },
+ "B1": {
+  "QA": {
+   "repaired_points": 137613,
+   "D_at_repaired_mean_before": 0.25942468643188477,
+   "D_at_repaired_mean_after": 0.3251256048679352,
+   "D_at_repaired_median_before": 0.20158229768276215,
+   "D_at_repaired_median_after": 0.21511003375053406,
+   "pct_repaired_D_decreased": 45.44265440038369,
+   "pct_repaired_D_increased": 54.241968418681374,
+   "pct_repaired_D_gt_0p2_before": 50.3869547208476,
+   "pct_repaired_D_gt_0p2_after": 52.98481974813426,
+   "unflagged_neighbours": 132508,
+   "pct_neighbours_D_increased_by_gt_0p05": 35.902737947897485,
+   "pct_neighbours_D_decreased_by_gt_0p05": 21.163250520723274,
+   "leg_segment_frames_dev_gt_0p2_pct_before": 14.293649233189146,
+   "leg_segment_frames_dev_gt_0p2_pct_after": 14.480436492331892,
+   "knee_frames_lt90_pct_before": 6.423023987416437,
+   "knee_frames_lt90_pct_after": 5.803676759732599,
+   "windows_with_knee_lt90_pct_before": 56.97994494691309,
+   "windows_with_knee_lt90_pct_after": 49.39048368069209
+  },
+  "uniform_random": {
+   "repaired_points": 137613,
+   "D_at_repaired_mean_before": 0.1507718563079834,
+   "D_at_repaired_mean_after": 0.30885201692581177,
+   "D_at_repaired_median_before": 0.10189411044120789,
+   "D_at_repaired_median_after": 0.18226595222949982,
+   "pct_repaired_D_decreased": 29.778436630260224,
+   "pct_repaired_D_increased": 70.18813629526281,
+   "pct_repaired_D_gt_0p2_before": 26.16177250695792,
+   "pct_repaired_D_gt_0p2_after": 46.28487134209704,
+   "unflagged_neighbours": 226486,
+   "pct_neighbours_D_increased_by_gt_0p05": 32.36623897282834,
+   "pct_neighbours_D_decreased_by_gt_0p05": 9.3074185600876,
+   "leg_segment_frames_dev_gt_0p2_pct_before": 14.293649233189146,
+   "leg_segment_frames_dev_gt_0p2_pct_after": 14.429561541486432,
+   "knee_frames_lt90_pct_before": 6.423023987416437,
+   "knee_frames_lt90_pct_after": 6.387141171844278,
+   "windows_with_knee_lt90_pct_before": 56.97994494691309,
+   "windows_with_knee_lt90_pct_after": 56.822650412898156
+  }
+ },
+ "B2": {
+  "QA": {
+   "angle_abs_change_deg_mean": {
+    "knee_L": 2.8413498401641846,
+    "knee_R": 3.0153887271881104,
+    "elbow_L": 2.973818063735962,
+    "elbow_R": 2.904275417327881
+   },
+   "angle_abs_change_deg_p99": {
+    "knee_L": 58.36875915527344,
+    "knee_R": 60.387874603271484,
+    "elbow_L": 55.20435333251953,
+    "elbow_R": 52.26683807373047
+   },
+   "angle_trajectory_corr_median": {
+    "knee_L": 0.942018989577284,
+    "knee_R": 0.9373915919832316,
+    "elbow_L": 0.9337220414065026,
+    "elbow_R": 0.935258084980857
+   },
+   "angular_velocity_rms_before": {
+    "knee_L": 419.99066162109375,
+    "knee_R": 439.3080749511719,
+    "elbow_L": 382.0187683105469,
+    "elbow_R": 367.2818908691406
+   },
+   "angular_velocity_rms_after": {
+    "knee_L": 291.5334167480469,
+    "knee_R": 299.47393798828125,
+    "elbow_L": 286.9571228027344,
+    "elbow_R": 282.8611755371094
+   },
+   "joint_speed_mean_before": 1.005027413368225,
+   "joint_speed_mean_after": 0.8611345291137695,
+   "joint_speed_p99_before": 6.888790130615234,
+   "joint_speed_p99_after": 4.3621368408203125,
+   "hf_power_share_gt4Hz_wrists_ankles_before": 0.10922729969024658,
+   "hf_power_share_gt4Hz_wrists_ankles_after": 0.064778171479702,
+   "stride_period_windows_defined": 1297,
+   "stride_period_unchanged_pct": 81.0331534309946,
+   "stride_period_abs_change_frames_mean": 0.42328450269853507,
+   "stride_period_median_frames_before": 7.0,
+   "window_rms_coordinate_change": 0.03925123065710068
+  },
+  "uniform_random": {
+   "angle_abs_change_deg_mean": {
+    "knee_L": 1.206089973449707,
+    "knee_R": 1.265399694442749,
+    "elbow_L": 1.45085871219635,
+    "elbow_R": 1.435971736907959
+   },
+   "angle_abs_change_deg_p99": {
+    "knee_L": 23.90797996520996,
+    "knee_R": 24.95220375061035,
+    "elbow_L": 25.489904403686523,
+    "elbow_R": 25.506710052490234
+   },
+   "angle_trajectory_corr_median": {
+    "knee_L": 0.9878773234360904,
+    "knee_R": 0.9875252056699662,
+    "elbow_L": 0.9829640865984354,
+    "elbow_R": 0.9846001489752921
+   },
+   "angular_velocity_rms_before": {
+    "knee_L": 419.99066162109375,
+    "knee_R": 439.3080749511719,
+    "elbow_L": 382.0187683105469,
+    "elbow_R": 367.2818908691406
+   },
+   "angular_velocity_rms_after": {
+    "knee_L": 408.76373291015625,
+    "knee_R": 424.7662048339844,
+    "elbow_L": 377.45166015625,
+    "elbow_R": 363.9269104003906
+   },
+   "joint_speed_mean_before": 1.005027413368225,
+   "joint_speed_mean_after": 0.9527190923690796,
+   "joint_speed_p99_before": 6.888790130615234,
+   "joint_speed_p99_after": 6.5396809577941895,
+   "hf_power_share_gt4Hz_wrists_ankles_before": 0.10922729969024658,
+   "hf_power_share_gt4Hz_wrists_ankles_after": 0.10044778138399124,
+   "stride_period_windows_defined": 1360,
+   "stride_period_unchanged_pct": 89.8529411764706,
+   "stride_period_abs_change_frames_mean": 0.23161764705882354,
+   "stride_period_median_frames_before": 8.0,
+   "window_rms_coordinate_change": 0.01826716959476471
+  }
+ },
+ "B3": {
+  "frames_with_any_flag": 462733,
+  "flagged_joints_per_flagged_frame_hist": {
+   "1": 230613,
+   "2": 132858,
+   "3-5": 88319,
+   "6-9": 9554,
+   "10-19": 1389
+  },
+  "pct_flagged_points_in_frames_with_ge10_joints": 1.8475135768288786,
+  "pct_selected_windows_containing_ge10_frame": 24.931183641368463,
+  "hip_abs_jerk_z_gt5_pct_in_ge10_frames": 87.18502519798416,
+  "hip_abs_jerk_z_gt5_pct_all_frames": 1.6442859788849788,
+  "absolute": {
+   "flagged_point_pct": 2.0014400814965736,
+   "point_jaccard_vs_hip_relative": 0.5451108636959754,
+   "gated_windows": 2177,
+   "window_jaccard_vs_hip_relative": 0.543997383055283,
+   "hipcenter_flagged_points": 30882,
+   "pct_flagged_points_in_frames_with_ge10_joints": 2.035485654661512
+  },
+  "bone_vector": {
+   "flagged_point_pct": 2.319809223930357,
+   "point_jaccard_vs_hip_relative": 0.46515191208743367,
+   "gated_windows": 2750,
+   "window_jaccard_vs_hip_relative": 0.5011344299489506,
+   "hipcenter_flagged_points": 0,
+   "pct_flagged_points_in_frames_with_ge10_joints": 0.17675144614819577
+  }
+ },
+ "B6": {
+  "z>4, bone>0.15": {
+   "real_flagged_point_pct": 3.506232635673273,
+   "real_gated_windows": 11609,
+   "real_gated_window_pct": 21.502130024078532,
+   "real_repaired_points": 665915,
+   "clean_windows_flags_per_window": 1.9668924003009782,
+   "spike (1 frame)": {
+    "precision_pm1": 48.69211393140864,
+    "recall_pm1": 94.80812641083521,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 65.31461258450338,
+    "recall_pm1": 98.82116879859544,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 95.83346207322725,
+    "recall_pm1": 99.01241534988714,
+    "gated_pct": 99.77426636568849
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 53.58331873138251,
+    "recall_pm1": 63.792325056433405,
+    "gated_pct": 0.0
+   }
+  },
+  "z>4, bone>0.2": {
+   "real_flagged_point_pct": 3.2047022596777177,
+   "real_gated_windows": 9389,
+   "real_gated_window_pct": 17.390257455084274,
+   "real_repaired_points": 530639,
+   "clean_windows_flags_per_window": 1.4604966139954854,
+   "spike (1 frame)": {
+    "precision_pm1": 56.00269784172662,
+    "recall_pm1": 94.6576373212942,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 71.5824238943136,
+    "recall_pm1": 98.82116879859544,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 96.94216950641689,
+    "recall_pm1": 98.99046902432907,
+    "gated_pct": 99.47328818660647
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 60.09625025065169,
+    "recall_pm1": 63.401053423626784,
+    "gated_pct": 0.0
+   }
+  },
+  "z>4, bone>0.3": {
+   "real_flagged_point_pct": 2.768246434524912,
+   "real_gated_windows": 6536,
+   "real_gated_window_pct": 12.105945545471384,
+   "real_repaired_points": 362645,
+   "clean_windows_flags_per_window": 1.0458991723100075,
+   "spike (1 frame)": {
+    "precision_pm1": 63.87380398241531,
+    "recall_pm1": 94.6576373212942,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 77.98049701163887,
+    "recall_pm1": 98.79608728367194,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 97.95179954732379,
+    "recall_pm1": 98.9512791572611,
+    "gated_pct": 99.09706546275395
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 67.51490142136635,
+    "recall_pm1": 62.88939051918736,
+    "gated_pct": 0.0
+   }
+  },
+  "z>5, bone>0.15": {
+   "real_flagged_point_pct": 2.239852287460641,
+   "real_gated_windows": 3347,
+   "real_gated_window_pct": 6.1992961659566586,
+   "real_repaired_points": 180909,
+   "clean_windows_flags_per_window": 0.2588412340105342,
+   "spike (1 frame)": {
+    "precision_pm1": 86.1049519586105,
+    "recall_pm1": 89.54100827689993,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 92.55607115235885,
+    "recall_pm1": 97.49184850764986,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 98.88516705316499,
+    "recall_pm1": 97.40092801605216,
+    "gated_pct": 88.33709556057185
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 86.81169272603671,
+    "recall_pm1": 54.988713318284425,
+    "gated_pct": 0.0
+   }
+  },
+  "z>5, bone>0.2": {
+   "real_flagged_point_pct": 2.043790516762363,
+   "real_gated_windows": 2543,
+   "real_gated_window_pct": 4.710131505834414,
+   "real_repaired_points": 137613,
+   "clean_windows_flags_per_window": 0.0,
+   "spike (1 frame)": {
+    "precision_pm1": 99.18454935622317,
+    "recall_pm1": 89.39051918735892,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 99.3930514859774,
+    "recall_pm1": 97.44168547780286,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 99.67117853787536,
+    "recall_pm1": 97.37114371708051,
+    "gated_pct": 84.72535741158767
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 98.26361483820047,
+    "recall_pm1": 54.31151241534989,
+    "gated_pct": 0.0
+   }
+  },
+  "z>5, bone>0.3": {
+   "real_flagged_point_pct": 1.7529611965178735,
+   "real_gated_windows": 1661,
+   "real_gated_window_pct": 3.0764956473421003,
+   "real_repaired_points": 89908,
+   "clean_windows_flags_per_window": 0.0,
+   "spike (1 frame)": {
+    "precision_pm1": 99.56672443674177,
+    "recall_pm1": 89.24003009781791,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 99.89429175475686,
+    "recall_pm1": 97.41660396287936,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 99.92977528089888,
+    "recall_pm1": 97.29433157762729,
+    "gated_pct": 81.33935289691497
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 99.30441898527005,
+    "recall_pm1": 53.25808878856283,
+    "gated_pct": 0.0
+   }
+  },
+  "z>6, bone>0.15": {
+   "real_flagged_point_pct": 1.5072050379699946,
+   "real_gated_windows": 950,
+   "real_gated_window_pct": 1.7595851083533989,
+   "real_repaired_points": 51853,
+   "clean_windows_flags_per_window": 0.10308502633559068,
+   "spike (1 frame)": {
+    "precision_pm1": 93.08283518360376,
+    "recall_pm1": 82.61851015801355,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 96.36015325670498,
+    "recall_pm1": 95.15926761976424,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 99.124244307588,
+    "recall_pm1": 94.07919488337096,
+    "gated_pct": 43.86756960120392
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 92.97672519395671,
+    "recall_pm1": 49.691497366440935,
+    "gated_pct": 0.0
+   }
+  },
+  "z>6, bone>0.2": {
+   "real_flagged_point_pct": 1.3729579551768847,
+   "real_gated_windows": 737,
+   "real_gated_window_pct": 1.3650676051120578,
+   "real_repaired_points": 40586,
+   "clean_windows_flags_per_window": 0.0,
+   "spike (1 frame)": {
+    "precision_pm1": 99.49471750114837,
+    "recall_pm1": 82.61851015801355,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 99.53529541934056,
+    "recall_pm1": 95.10910458991724,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 99.68399010089473,
+    "recall_pm1": 94.01178831201405,
+    "gated_pct": 38.1489841986456
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 98.66071428571429,
+    "recall_pm1": 48.84875846501129,
+    "gated_pct": 0.0
+   }
+  },
+  "z>6, bone>0.3": {
+   "real_flagged_point_pct": 1.1702005000926097,
+   "real_gated_windows": 502,
+   "real_gated_window_pct": 0.929801815150954,
+   "real_repaired_points": 27732,
+   "clean_windows_flags_per_window": 0.0,
+   "spike (1 frame)": {
+    "precision_pm1": 99.76819656930923,
+    "recall_pm1": 82.24228743416103,
+    "gated_pct": 0.0
+   },
+   "jitter (3 frames)": {
+    "precision_pm1": 99.97761862130707,
+    "recall_pm1": 94.95861550037623,
+    "gated_pct": 0.0
+   },
+   "limb jitter (4 joints x 12 frames)": {
+    "precision_pm1": 99.94036741367702,
+    "recall_pm1": 93.86129922247304,
+    "gated_pct": 32.58088788562829
+   },
+   "offset (5 frames)": {
+    "precision_pm1": 99.57507082152975,
+    "recall_pm1": 47.027840481565086,
+    "gated_pct": 0.0
+   }
+  }
+ },
+ "B7_siit_audit_reproduction": {
+  "windows": 67399,
+  "shank_dev_gt20_frames_pct": 13.42918663481654,
+  "thigh_dev_gt20_frames_pct": 7.868421638303239,
+  "knee_lt90_frames_pct": 2.40170477306785,
+  "windows_knee_lt90_pct": 31.41886378136174,
+  "windows_leg_dev_gt50_pct": 14.586269825961809
+ },
+ "total_runtime_s": 28.56308603286743
+}
