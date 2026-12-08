@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+inputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+reproduction/quality_repair_synthetic/step1_stats.json
+reproduction/quality_repair_synthetic/synthetic_results.csv
+reproduction/quality_repair_synthetic/synthetic_typical_windows.csv
+reproduction/quality_repair_b_analyses/b_results.json
