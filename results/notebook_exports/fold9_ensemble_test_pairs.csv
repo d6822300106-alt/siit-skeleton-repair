@@ -1,0 +1,37 @@
+group,members,part,rank1,rank5,mAP
+Q0,Q0 s1,test,90.37,95.71,68.38
+Q0,Q0 s2,test,89.80,96.00,69.40
+Q0,Q0 s3,test,90.05,95.94,68.33
+Q2_legacy,Q2_legacy s1,test,93.11,96.93,69.79
+Q2_legacy,Q2_legacy s2,test,92.51,97.17,69.10
+Q2_legacy,Q2_legacy s3,test,92.64,96.80,69.28
+Q2_trainonly,Q2_trainonly s1,test,90.62,95.79,70.26
+Q2_trainonly,Q2_trainonly s2,test,90.52,96.19,65.56
+Q2_trainonly,Q2_trainonly s3,test,91.76,96.90,69.76
+Q0+Q0,Q0 s1 + Q0 s2,test,93.95,97.05,71.43
+Q0+Q0,Q0 s1 + Q0 s3,test,94.39,96.93,71.02
+Q0+Q0,Q0 s2 + Q0 s3,test,93.61,97.65,71.81
+Q0+Q2_legacy (same seed),Q0 s1 + Q2_legacy s1,test,92.97,97.01,71.16
+Q0+Q2_legacy (same seed),Q0 s2 + Q2_legacy s2,test,92.49,97.65,71.48
+Q0+Q2_legacy (same seed),Q0 s3 + Q2_legacy s3,test,93.02,97.67,71.13
+Q0+Q2_legacy (different seed),Q0 s1 + Q2_legacy s2,test,93.30,96.84,70.83
+Q0+Q2_legacy (different seed),Q0 s1 + Q2_legacy s3,test,93.26,97.16,70.97
+Q0+Q2_legacy (different seed),Q0 s2 + Q2_legacy s1,test,93.12,97.40,71.96
+Q0+Q2_legacy (different seed),Q0 s2 + Q2_legacy s3,test,93.37,97.39,71.69
+Q0+Q2_legacy (different seed),Q0 s3 + Q2_legacy s1,test,93.29,97.24,71.37
+Q0+Q2_legacy (different seed),Q0 s3 + Q2_legacy s2,test,92.91,98.70,71.06
+Q0+Q2_trainonly (same seed),Q0 s1 + Q2_trainonly s1,test,93.76,96.48,71.45
+Q0+Q2_trainonly (same seed),Q0 s2 + Q2_trainonly s2,test,92.17,97.28,69.81
+Q0+Q2_trainonly (same seed),Q0 s3 + Q2_trainonly s3,test,93.16,97.82,71.34
+Q0+Q2_trainonly (different seed),Q0 s1 + Q2_trainonly s2,test,93.83,96.80,69.09
+Q0+Q2_trainonly (different seed),Q0 s1 + Q2_trainonly s3,test,93.00,96.88,71.20
+Q0+Q2_trainonly (different seed),Q0 s2 + Q2_trainonly s1,test,92.89,97.49,72.15
+Q0+Q2_trainonly (different seed),Q0 s2 + Q2_trainonly s3,test,92.38,97.91,71.99
+Q0+Q2_trainonly (different seed),Q0 s3 + Q2_trainonly s1,test,92.89,97.70,71.70
+Q0+Q2_trainonly (different seed),Q0 s3 + Q2_trainonly s2,test,92.59,96.69,69.39
+Q2_legacy+Q2_legacy,Q2_legacy s1 + Q2_legacy s2,test,93.72,97.24,71.31
+Q2_legacy+Q2_legacy,Q2_legacy s1 + Q2_legacy s3,test,92.56,97.00,71.36
+Q2_legacy+Q2_legacy,Q2_legacy s2 + Q2_legacy s3,test,93.28,97.41,71.01
+Q2_trainonly+Q2_trainonly,Q2_trainonly s1 + Q2_trainonly s2,test,92.48,96.85,69.94
+Q2_trainonly+Q2_trainonly,Q2_trainonly s1 + Q2_trainonly s3,test,92.82,97.34,72.07
+Q2_trainonly+Q2_trainonly,Q2_trainonly s2 + Q2_trainonly s3,test,92.52,97.05,69.41

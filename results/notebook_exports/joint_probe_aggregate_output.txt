@@ -1,0 +1,114 @@
+fold 0: flagged points 2.14%, gated windows 142/2864, baseline R1 Q0 88.85 Q2 91.31 (73s)
+fold 1: flagged points 2.05%, gated windows 109/2862, baseline R1 Q0 93.65 Q2 92.80 (69s)
+fold 2: flagged points 1.88%, gated windows 81/2865, baseline R1 Q0 92.63 Q2 90.10 (69s)
+fold 3: flagged points 2.06%, gated windows 118/2863, baseline R1 Q0 92.00 Q2 93.18 (68s)
+fold 4: flagged points 1.96%, gated windows 110/2863, baseline R1 Q0 93.09 Q2 93.30 (68s)
+fold 5: flagged points 2.09%, gated windows 124/2863, baseline R1 Q0 93.75 Q2 93.42 (68s)
+fold 6: flagged points 2.07%, gated windows 108/2862, baseline R1 Q0 91.09 Q2 90.93 (69s)
+fold 7: flagged points 1.90%, gated windows 94/2863, baseline R1 Q0 94.00 Q2 92.75 (68s)
+fold 8: flagged points 1.92%, gated windows 80/2862, baseline R1 Q0 91.96 Q2 93.61 (72s)
+fold 9: flagged points 1.92%, gated windows 96/2862, baseline R1 Q0 90.88 Q2 90.62 (68s)
+=== BASELINE (deterministic pass) ===
+       rank1  rank5    mAP
+model                     
+Q0     92.19  96.66  72.81
+Q2     92.20  96.74  73.22
+=== Q0: change vs baseline, mean over 10 folds (pp) ===
+                  condition    dR1  R1_up  p_R1    dR5    dmAP  mAP_up  p_mAP
+   freeze_group:lower_limbs -9.556      0 0.000 -3.679 -20.756       0  0.000
+   freeze_group:upper_limbs -8.727      0 0.000 -3.675 -16.938       0  0.000
+   freeze_group:ankles+feet -6.607      0 0.000 -2.616 -13.477       0  0.000
+        freeze_group:ankles -4.509      0 0.000 -1.919 -10.334       0  0.000
+         freeze_group:knees -3.909      0 0.000 -1.241  -9.267       0  0.000
+  freeze_group:hands+wrists -3.035      0 0.000 -0.919  -6.486       0  0.000
+     freeze_group:head+neck -2.847      0 0.000 -0.686  -5.744       0  0.000
+        freeze_group:elbows -2.713      0 0.000 -1.139  -8.347       0  0.000
+        freeze_group:wrists -2.227      1 0.001 -0.769  -5.676       0  0.000
+          freeze:AnkleRight -2.108      0 0.000 -0.505  -4.520       0  0.000
+       freeze:ShoulderRight -2.094      0 0.000 -1.214  -4.455       0  0.000
+        freeze:ShoulderLeft -2.024      0 0.000 -0.395  -4.301       0  0.000
+      freeze:ShoulderCenter -1.904      1 0.010 -0.518  -4.894       0  0.000
+            freeze:KneeLeft -1.685      0 0.000 -0.615  -4.066       0  0.000
+          freeze:ElbowRight -1.545      1 0.000 -0.647  -4.097       0  0.000
+           freeze:AnkleLeft -1.521      1 0.000 -0.364  -4.258       0  0.000
+           freeze:KneeRight -1.457      0 0.002 -0.491  -3.808       0  0.000
+           freeze:ElbowLeft -1.357      0 0.000 -0.709  -4.172       0  0.000
+                freeze:Head -1.302      1 0.002 -0.551  -3.584       0  0.000
+       freeze_group:hips_LR -1.200      0 0.000 -0.436  -3.060       0  0.000
+         freeze_group:hands -1.059      2 0.013 -0.553  -3.188       0  0.000
+          freeze_group:feet -1.056      1 0.002 -0.263  -2.859       0  0.000
+          freeze:WristRight -0.934      1 0.002 -0.327  -2.603       0  0.000
+           freeze:WristLeft -0.615      2 0.067  0.059  -2.549       0  0.000
+           freeze:FootRight -0.610      2 0.088  0.044  -1.293       0  0.000
+            freeze:HipRight -0.447      2 0.051 -0.014  -0.910       0  0.000
+             freeze:HipLeft -0.385      2 0.010  0.091  -0.982       0  0.000
+           freeze:HandRight -0.300      3 0.308 -0.237  -1.237       0  0.000
+            freeze:HandLeft -0.263      2 0.414 -0.070  -1.472       0  0.000
+               freeze:Spine -0.226      3 0.211  0.096  -0.120       3  0.131
+         freeze_group:spine -0.226      3 0.211  0.096  -0.120       3  0.131
+            freeze:FootLeft -0.149      5 0.564  0.085  -1.155       0  0.000
+test_random:all_flags_count  0.114      5 0.659 -0.041  -0.253       2  0.011
+      test_repair:all_flags  0.116      3 0.771  0.053  -0.322       3  0.055
+   test_random:gated5_count  0.185      5 0.268  0.083   0.001       3  0.989
+         test_repair:gated5  0.203      5 0.238  0.046   0.040       5  0.556
+=== Q2: change vs baseline, mean over 10 folds (pp) ===
+                  condition    dR1  R1_up  p_R1    dR5    dmAP  mAP_up  p_mAP
+   freeze_group:lower_limbs -9.644      0 0.000 -4.458 -20.928       0  0.000
+   freeze_group:upper_limbs -9.516      0 0.000 -3.443 -16.601       0  0.000
+   freeze_group:ankles+feet -6.508      0 0.000 -2.883 -14.096       0  0.000
+        freeze_group:ankles -4.774      0 0.000 -2.172 -10.984       0  0.000
+         freeze_group:knees -3.488      0 0.000 -1.180  -9.064       0  0.000
+  freeze_group:hands+wrists -3.294      0 0.000 -1.069  -6.063       0  0.000
+        freeze_group:elbows -3.034      0 0.000 -1.166  -7.841       0  0.000
+     freeze_group:head+neck -2.605      0 0.000 -0.979  -5.802       0  0.000
+      freeze:ShoulderCenter -2.597      0 0.002 -0.787  -5.229       0  0.000
+        freeze_group:wrists -2.407      0 0.000 -0.877  -5.408       0  0.000
+          freeze:AnkleRight -2.370      0 0.000 -0.635  -4.790       0  0.000
+       freeze:ShoulderRight -2.045      1 0.005 -1.189  -4.435       0  0.000
+           freeze:AnkleLeft -1.781      0 0.003 -1.006  -4.524       0  0.000
+          freeze:ElbowRight -1.471      0 0.002 -0.762  -3.861       0  0.000
+           freeze:ElbowLeft -1.453      1 0.002 -0.618  -3.855       0  0.000
+                freeze:Head -1.378      1 0.005 -0.476  -3.416       0  0.000
+          freeze_group:feet -1.349      1 0.008 -0.245  -3.197       0  0.000
+           freeze:KneeRight -1.296      3 0.042 -0.432  -3.808       0  0.000
+            freeze:KneeLeft -1.280      1 0.007 -0.646  -3.948       0  0.000
+        freeze:ShoulderLeft -1.224      2 0.032 -0.455  -3.950       0  0.000
+           freeze:WristLeft -1.131      0 0.003 -0.574  -2.563       0  0.000
+         freeze_group:hands -1.086      1 0.004 -0.473  -3.022       0  0.000
+       freeze_group:hips_LR -0.889      1 0.011 -0.401  -2.733       0  0.000
+          freeze:WristRight -0.657      3 0.098 -0.501  -2.384       0  0.000
+            freeze:HandLeft -0.639      2 0.067 -0.352  -1.407       0  0.000
+           freeze:FootRight -0.620      2 0.027 -0.023  -1.400       0  0.000
+             freeze:HipLeft -0.595      1 0.054 -0.202  -0.887       0  0.000
+            freeze:FootLeft -0.438      3 0.078 -0.016  -1.193       0  0.000
+            freeze:HipRight -0.332      2 0.264 -0.226  -0.875       0  0.000
+test_random:all_flags_count -0.244      4 0.479  0.032  -0.251       2  0.056
+   test_random:gated5_count -0.142      2 0.016  0.023  -0.053       2  0.045
+         test_repair:gated5 -0.125      2 0.158  0.101  -0.002       5  0.963
+      test_repair:all_flags -0.110      6 0.744 -0.081  -0.384       1  0.000
+           freeze:HandRight  0.029      3 0.932 -0.257  -1.133       0  0.000
+         freeze_group:spine  0.086      5 0.718 -0.126  -0.126       1  0.031
+               freeze:Spine  0.086      5 0.718 -0.126  -0.126       1  0.031
+=== test flagged-point rate by joint (% of points, mean over folds) ===
+joint
+HipCenter         0.000
+Spine             1.391
+ShoulderCenter    1.294
+Head              0.683
+ShoulderLeft      2.054
+ElbowLeft         2.067
+WristLeft         2.424
+HandLeft          2.579
+ShoulderRight     2.190
+ElbowRight        2.096
+WristRight        2.498
+HandRight         2.730
+HipLeft           2.520
+KneeLeft          2.563
+AnkleLeft         2.804
+FootLeft          1.269
+HipRight          2.495
+KneeRight         2.531
+AnkleRight        2.649
+FootRight         1.167
+PROBE DONE

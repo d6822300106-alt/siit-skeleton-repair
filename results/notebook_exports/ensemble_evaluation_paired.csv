@@ -1,0 +1,10 @@
+part,metric,contrast,mean,pos,p_t,p_w
+test,rank1,Q2-Q0,0.061,5,0.8967,1.0000
+test,rank1,ENS-Q0,1.047,9,0.0118,0.0039
+test,rank1,ENS-Q2,0.986,8,0.0425,0.0488
+test,rank5,Q2-Q0,0.082,6,0.6067,0.7695
+test,rank5,ENS-Q0,0.450,7,0.0217,0.0645
+test,rank5,ENS-Q2,0.367,8,0.0150,0.0137
+test,mAP,Q2-Q0,0.416,6,0.1906,0.2324
+test,mAP,ENS-Q0,1.963,10,0.0000,0.0020
+test,mAP,ENS-Q2,1.547,10,0.0000,0.0020
