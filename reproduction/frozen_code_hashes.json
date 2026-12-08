@@ -1,0 +1,20 @@
+{
+  "main_siit.py": "3eb723588938e281c6b82b3a9edc2ce704e83f1cea657e77e13fd7794e2c428e",
+  "prepare_quality.py": "23c6a213b6c948381e71f4b492d891744da72bdd1106fdf24b8d220a2e5d33f1",
+  "resumable_train.py": "fd1e64f17dbf4fa801fec6f8d30ed9db4adcb64e0f22c8b5c54925ff3222d7d4",
+  "feeders/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "feeders/feeder_siit_q2.py": "510993d7aec88b43bc8ea3c40b163fc20180da615524e24ecaed1909acb775f9",
+  "feeders/feeder_siit.py": "89145c538fd20aac185e11fbeb7ebc685f731ac144516af6a6ebbc4e2d120bf1",
+  "graph/tools.py": "9616f9b18bb0f8002db25c8be33822eaeed6240feb410be0ea3a9fc022c026ea",
+  "graph/__init__.py": "16635bd682d8c0ee8510d8e6be2f721ffb667e2b0523325020ebe1f7fb956651",
+  "graph/siit_cn_b.py": "476c14f25857aec2241aec2bdeef8baa98b0cb1034d35fa7f7bdb1bf5aa375fb",
+  "model/hypergcn_base.py": "b1e21b08c25194635f6505427597d860faffe5791a8abae957002b05319eca4d",
+  "model/spatial_coordination.py": "a9148ee74500aa82e3501cece809de68025b1ca437880d928e8d9a546948159c",
+  "model/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "model/hypergcn_temporal_screen.py": "eb0efcd6a5e8c738a800612bba1c03522b1664724edc90337a1b084ce21063d5",
+  "model/regional_virtual.py": "bca89104ec1256422d110e19430a8bc5354c4f338b0b2c913eefbc472fd9052f",
+  "evaluation/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "evaluation/siit_retrieval.py": "0892832ef7f3387ff127e3beca96bd4a7d3ecdcdac3f137413998208e668d210",
+  "model/temporal_backends/source_loader.py": "e25080e432905f885c3136e1a0e5d91ae2a2fdc1f31f4a05e89d53b3f82c8f06",
+  "model/temporal_backends/__init__.py": "16ff638a4bc7965ebdb425c9fe9d74abbb5c002ff33c07f08e4a4c4767f7b64b"
+}
