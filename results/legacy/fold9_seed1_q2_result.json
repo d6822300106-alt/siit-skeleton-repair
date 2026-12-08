@@ -1,0 +1,12 @@
+{
+  "best_epoch": 49,
+  "best_val_rank1": 0.918731379659263,
+  "test_eval_main": {
+    "rank1": 0.9310850701613501,
+    "rank5": 0.968362102675828,
+    "mAP": 0.6978681730367785,
+    "num_templates": 904,
+    "num_identities": 39
+  },
+  "elapsed_seconds": 17221.644316911697
+}
