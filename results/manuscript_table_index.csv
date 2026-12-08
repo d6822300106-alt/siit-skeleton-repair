@@ -1,0 +1,15 @@
+table,label,path,source_precision
+2,structural_audit,train_only/structural_audit.csv,as printed in revised manuscript
+5,trainonly_folds,train_only/ten_fold_single_model.csv,as printed in revised manuscript
+6,cue_ablation,train_only/synthetic/cue_rule_comparison.csv,as printed in revised manuscript
+7,trainonly_random,train_only/fold9_random_control.csv,as printed in revised manuscript
+8,trainonly_gate,train_only/fold9_gate_sensitivity.csv,as printed in revised manuscript
+9,fold9_ensembles,train_only/fold9_ensemble_control.csv,as printed in revised manuscript
+10,azure_trainonly,train_only/azure_walk_model_summary.csv,as printed in revised manuscript
+11,joint_probe,train_only/test_time_joint_probing.csv,as printed in revised manuscript
+12,fold9_three_seed_results,legacy/fold9_backbones.csv,as printed in revised manuscript
+13,hypergcn_crossfold_results,legacy/ten_fold_global_calibration.csv,as printed in revised manuscript
+14,random_location_control,legacy/fold9_global_random_control.csv,archived summary
+15,threshold_sensitivity,legacy/fold9_global_gate_sensitivity.csv,archived summary
+16,crossdataset_results,legacy/external_datasets_global_calibration.csv,archived summary
+17,ensemble,train_only/ten_fold_snapshot_ensemble.csv,as printed in revised manuscript
