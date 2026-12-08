@@ -1,0 +1,15 @@
+{
+  "zenodo_url": "https://zenodo.org/records/7997856/files/Azure%20Kinect%20Body%20Tracking%20Dataset.zip?download=1",
+  "zenodo_zip_sha256": "bb1b5c716a4f2c10fb9988cfae0a5b302bcdb993722aff8e3b9b45ba32e7c7a5",
+  "X_raw_sha256": "67e0afdfaabd237b0730f2d0d0bfdb80321aaeb2e92ab9418ad307b390b67ada",
+  "checkpoints": {
+    "siit_fold9_Q0_seed1.pt": "1011df0af9e8b9ddcef32aaec3babaaf21358705723903b0574af35b391c16f2",
+    "siit_fold9_Q0_seed2.pt": "7d77b09166dd791f49f3678795a35e8f30b67b2865a8ab1bd8683c7e4d8c1f6f",
+    "siit_fold9_Q0_seed3.pt": "35fcd94b5fa43e4f838f9261633a48821bf640a752d46a5075c0e8820bd819e8",
+    "siit_fold9_Q2_seed1.pt": "2b84670e181c0bc9140ebc812cf4bb5d8ca24c76cbab65c4cb57e1f69c0c305f",
+    "siit_fold9_Q2_seed2.pt": "9b5905b8f9f2fc1acc47ab91d3741dcfbb00045565ca22624f0058af0d18d118",
+    "siit_fold9_Q2_seed3.pt": "e4faa4c4bf30f8d9ab13fe3f82add8c2648240ec4aad1458d48167bcbaeee9a2"
+  },
+  "build_azure_npz_v2.py": "20691580ed85183d8e69529f93ee9a3410742bb3cb98d617d72bd37f81602394",
+  "conversion": "x,y negated (180 deg about z, no mirror); Kinect v1 L/R labels (swap when nose farther than head)"
+}
