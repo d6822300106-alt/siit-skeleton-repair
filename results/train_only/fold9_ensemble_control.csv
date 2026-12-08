@@ -1,0 +1,7 @@
+combination,n,rank1,rank5,map
+Q0,3,90.07 ± 0.29,95.88,68.71
+QA,3,90.97 ± 0.69,96.30,68.53
+"Q0 + Q0, different seeds",3,93.98 ± 0.39,97.21,71.42
+"Q0 + QA, same seed",3,93.03 ± 0.80,97.19,70.87
+"Q0 + QA, different seeds",6,92.93 ± 0.50,97.24,70.92
+"QA + QA, different seeds",3,92.60 ± 0.19,97.08,70.48

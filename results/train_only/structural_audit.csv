@@ -1,0 +1,7 @@
+criterion,siit_cn_b,kgbd,azure
+Windows (count),"67,399","7,782","4,527"
+Shank deviation >20% (frames),13.43,2.55,0.24
+Thigh deviation >20% (frames),7.87,1.22,0.24
+Knee angle <90° (frames),4.50,0.49,0.08
+"Windows, knee angle <90°",31.42,5.14,2.34
+"Windows, leg deviation >50%",14.59,3.65,0.02

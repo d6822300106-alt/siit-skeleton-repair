@@ -1,0 +1,13 @@
+operation,q0_rank1_delta_pp,q0_map_delta_pp,qa_rank1_delta_pp,qa_map_delta_pp
+Freeze lower limbs (8),-9.56,-20.76,-9.64,-20.93
+Freeze upper limbs (8),-8.73,-16.94,-9.52,-16.60
+Freeze ankles + feet,-6.61,-13.48,-6.51,-14.10
+Freeze ankles,-4.51,-10.33,-4.77,-10.98
+Freeze knees,-3.91,-9.27,-3.49,-9.06
+Freeze hands + wrists,-3.04,-6.49,-3.29,-6.06
+Freeze head + neck,-2.85,-5.74,-2.61,-5.80
+Freeze feet,-1.06,-2.86,-1.35,-3.20
+"Repair, all flagged",+0.12,-0.32,-0.11,-0.38
+"Random, same count",+0.11,-0.25,-0.24,-0.25
+"Repair, r_n>0.05 only",+0.20,+0.04,-0.13,0.00
+"Random, same windows",+0.19,0.00,-0.14,-0.05

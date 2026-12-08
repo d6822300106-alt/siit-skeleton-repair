@@ -1,0 +1,13 @@
+condition,seed,rank1_pct,rank5_pct,map_pct
+Q0,1,90.88,95.71,68.44
+Q0,2,89.80,96.00,69.40
+Q0,3,90.05,95.94,68.33
+QA,1,90.62,95.79,70.26
+QA,2,90.52,96.19,65.56
+QA,3,91.76,96.90,69.76
+random_structure_matched,1,91.28,96.19,69.94
+random_structure_matched,2,89.60,96.12,69.33
+random_structure_matched,3,91.59,95.26,68.72
+random_uniform,1,90.18,95.49,67.67
+random_uniform,2,88.68,94.55,66.11
+random_uniform,3,91.64,95.60,70.03
